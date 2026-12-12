@@ -1,1 +1,48 @@
 /* your code here */
+.img{
+	width:30px;
+	height:30px;
+	border-radius:50%;
+	
+}
+.logo_name{
+  font-size: 40px;
+}
+.top{
+	display:flex;
+	justify-content:space-between;
+}
+.bottom-details {
+	
+	display:flex;
+	justify-content:space-between;
+}
+.link-boxes{
+		padding:5px;
+	margin:5px;
+	font-size:20px;
+	display:flex;
+	color:white;
+	justify-content:space-between;
+}
+.child{
+	padding:5px;
+	margin:5px;
+	display:flex;
+	flex-direction:column;
+}
+.copyright{
+	height:30px;
+	background-color:grey;
+	display:flex;
+	justify-items:center;
+	padding:5px;
+	font-size:18px;
+	justify-content:space-between;
+}
+body{
+	
+
+	background-color:black;
+	color:white;
+}
